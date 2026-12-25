@@ -1,5 +1,7 @@
 18-year-old student at TFO Meran (electronics and electrical engineering), South Tyrol.
 
+**Portfolio:** [antoniodestefani.dev](https://antoniodestefani.dev), a terminal you can `ls`, `cd` and `cat` through, with a 3D view of the OlivePi board. React + TypeScript frontend, Go API, self-hosted on a Raspberry Pi Zero 2 W behind a Cloudflare Tunnel.
+
 **Currently building:** OlivePi, my own single-board computer (custom PCB in EasyEDA, T113-S3 SoC), and [Linux Pinux](https://github.com/DSAntonio08/Linux-Pinux), the Linux distro that runs on it.
 
 **Currently learning:** Rust, working through [_The Rust Programming Language_](https://doc.rust-lang.org/book/).
@@ -14,8 +16,8 @@
 
 **Stack**
 
-[![](https://skillicons.dev/icons?i=c,cpp,rust,py,js,bash&perline=6)](https://skillicons.dev)
+[![](https://skillicons.dev/icons?i=c,cpp,rust,py,ts,js,bash&perline=9)](https://skillicons.dev)
 
 **Tools**
 
-[![](https://skillicons.dev/icons?i=neovim,linux,git,apple,docker,nginx&perline=6)](https://skillicons.dev)
+[![](https://skillicons.dev/icons?i=neovim,linux,git,docker,nginx,raspberrypi,cloudflare&perline=8)](https://skillicons.dev)
