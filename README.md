@@ -12,7 +12,7 @@
 - [n8n](https://github.com/n8n-io/n8n/pull/33581): added domain filters to the Odoo node's custom resources
 - [n8n](https://github.com/n8n-io/n8n/pull/42268): fixed gzip file names being cut at the first dot in the Compression node
 
-**In review:** [btop #1939](https://github.com/aristocratos/btop/pull/1939) (GPU draw crash guard), [btop #1989](https://github.com/aristocratos/btop/pull/1989) (semaphore double-release crash), [Waybar #5532](https://github.com/Alexays/Waybar/pull/5532) (niri window title in overview)
+**In review:** [n8n #48750](https://github.com/n8n-io/n8n/pull/48750) (missing table ID in the Quick Base node), [n8n #48751](https://github.com/n8n-io/n8n/pull/48751) (Quick Base report paging), [btop #1939](https://github.com/aristocratos/btop/pull/1939) (GPU draw crash guard), [btop #1989](https://github.com/aristocratos/btop/pull/1989) (semaphore double-release crash), [Waybar #5532](https://github.com/Alexays/Waybar/pull/5532) (niri window title in overview)
 
 **Stack**
 
